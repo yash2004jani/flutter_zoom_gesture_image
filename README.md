@@ -13,7 +13,7 @@ Easily implement a professional zoomable image UI with support for:
 ✅ **Pinch-to-Zoom**: Intuitive multi-touch scaling. ✅ **Panning**: Smooth drag-to-pan functionality. ✅ **Double-Tap**: Smart zoom-in and reset logic. ✅ **Customizable**: Control zoom levels, animation duration, and background color. ✅ **Lightweight**: Built on top of `InteractiveViewer` for native performance.
 
 ## Preview
-![gesture.gif](asset/gesture.gif)
+![gesture .gif](asset/gesture%20.gif)
 
 ## Installation
 Add the package to your `pubspec.yaml`:
